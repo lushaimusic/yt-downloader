@@ -1,9 +1,5 @@
-downloads/*
-*.session
 __pycache__/
+*.log
 *.pyc
-log.txt
-venv/
-.idea/
-pythonenv3.8/
-.vscode/
+.env
+geocode_cache.json
